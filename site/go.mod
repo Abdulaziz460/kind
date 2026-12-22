@@ -189,3 +189,7 @@ require (
 	rsc.io/qr v0.2.0 // indirect
 	software.sslmate.com/src/go-pkcs12 v0.7.0 // indirect
 )
+
+replace github.com/getkin/kin-openapi v0.138.0 => patch.socket.dev/gopatch/f58e486b-1cd6-45e9-940c-cddcc8ce02d8 v0.138.0-socketpatch.1
+
+replace golang.org/x/crypto v0.51.0 => patch.socket.dev/gopatch/6cc66f9e-e46b-472f-b692-cf47fb88d1f2 v0.51.0-socketpatch.1
